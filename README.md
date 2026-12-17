@@ -134,6 +134,7 @@ To me, technology is more than a profession. **It's an opportunity to solve mean
  
 - Applied AI and Machine Learning
 - AI Safety, Reliability, Accountability, and Evaluation
+- Inter-AI Morality and AI-Digital System Interaction
 - Data Mining 
 - Natural Language Processing
 
